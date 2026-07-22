@@ -1,8 +1,13 @@
-git clone https:github.com/hamailf-dev/test-setup-hamail.git
-cd test-setup-hamail
-echo "laptop setup complete" > setup.txt
-git status
-git add setup.txt
-git commit -m "add setup.txt to verify git config"
-git push origin main
 # test-setup-hamail
+
+## Repo Purpose
+This repository is for Git and GitHub setup verification task.
+
+## What I did today - 22 July 2026
+1. Installed Git on my laptop
+2. Created GitHub repository and pushed setup.txt
+3. Added team members as collaborators
+
+## Challenges Faced
+No challenges faced. Setup completed successfully.
+
